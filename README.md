@@ -1,5 +1,7 @@
 # Deep Learning Experiments: MLPs, CNNs, and Analog Clock-Time Prediction
 
+Originally a Leiden University coursework team project. This version was rebuilt independently for GitHub.
+
 TensorFlow/Keras experiments that compare dense and convolutional neural-network baselines across two controlled tasks:
 
 1. **Image classification:** MLP and CNN models trained on Fashion-MNIST and CIFAR-10.
