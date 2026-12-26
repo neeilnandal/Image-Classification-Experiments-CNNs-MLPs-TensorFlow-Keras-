@@ -21,7 +21,7 @@ The objective is not to chase a leaderboard number. It is to examine how represe
 | **Tasks**         | Fashion-MNIST classification, CIFAR-10 classification, analog clock-time prediction                                                          |
 | **Models**        | MLPs and CNNs                                                                                                                                |
 | **Validation**    | Held-out test accuracy for classification; circular time error in minutes for clock prediction                                               |
-| **Documentation** | Architecture notes in [`docs/architecture.md`](docs/architecture.md) and full report in [`deeplearning_report.pdf`](deeplearning_report.pdf) |
+| **Documentation** | Architecture notes in [`docs/architecture.md`](docs/architecture.md) |
 | **Scope**         | Educational research project; no transfer learning, augmentation pipeline, or production serving layer                                       |
 
 ---
@@ -76,7 +76,6 @@ Image-Classification-Experiments-CNNs-MLPs-TensorFlow-Keras-/
 ├── image_classification_experiments.py   # Root-level experiment script
 ├── A1_TASK_1.ipynb                       # Original Task 1 notebook
 ├── IDL_A1-Task_2.ipynb                   # Original Task 2 notebook
-├── deeplearning_report.pdf               # Full written report
 │
 ├── src/
 │   ├── a1_task_1.py                      # Task 1: Fashion-MNIST / CIFAR-10 experiments
